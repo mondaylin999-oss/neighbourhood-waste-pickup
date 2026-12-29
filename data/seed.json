@@ -1,0 +1,38 @@
+{
+  "ward": {
+    "name": "Maple Lane Ward",
+    "today": "2027-01-06",
+    "helpline": "Ward desk 080-441-2200",
+    "holidayNote": "Republic Day week: Thursday organic pickup moves to Friday 8 Jan 2027."
+  },
+  "streets": [
+    { "id": "maple", "name": "Maple Lane", "homes": 42 },
+    { "id": "cedar", "name": "Cedar Cross", "homes": 31 },
+    { "id": "mill", "name": "Mill Road", "homes": 55 },
+    { "id": "well", "name": "Well Court", "homes": 18 }
+  ],
+  "pickups": [
+    { "id": "p1", "streetId": "maple", "date": "2027-01-06", "day": "Wednesday", "type": "General waste", "window": "07:00–09:00" },
+    { "id": "p2", "streetId": "maple", "date": "2027-01-08", "day": "Friday", "type": "Organic", "window": "07:00–09:00" },
+    { "id": "p3", "streetId": "maple", "date": "2027-01-09", "day": "Saturday", "type": "Recycling", "window": "08:00–10:00" },
+    { "id": "p4", "streetId": "cedar", "date": "2027-01-07", "day": "Thursday", "type": "General waste", "window": "07:00–09:00" },
+    { "id": "p5", "streetId": "cedar", "date": "2027-01-08", "day": "Friday", "type": "Organic", "window": "07:00–09:00" },
+    { "id": "p6", "streetId": "cedar", "date": "2027-01-10", "day": "Sunday", "type": "Recycling", "window": "08:00–10:00" },
+    { "id": "p7", "streetId": "mill", "date": "2027-01-06", "day": "Wednesday", "type": "Organic", "window": "06:30–08:30" },
+    { "id": "p8", "streetId": "mill", "date": "2027-01-07", "day": "Thursday", "type": "General waste", "window": "07:00–09:00" },
+    { "id": "p9", "streetId": "mill", "date": "2027-01-09", "day": "Saturday", "type": "Bulky items", "window": "09:00–12:00" },
+    { "id": "p10", "streetId": "well", "date": "2027-01-07", "day": "Thursday", "type": "General waste", "window": "08:00–10:00" },
+    { "id": "p11", "streetId": "well", "date": "2027-01-08", "day": "Friday", "type": "Organic", "window": "08:00–10:00" },
+    { "id": "p12", "streetId": "well", "date": "2027-01-09", "day": "Saturday", "type": "Recycling", "window": "08:00–10:00" }
+  ],
+  "reports": [
+    {
+      "id": "r1",
+      "streetId": "mill",
+      "date": "2027-01-05",
+      "type": "General waste",
+      "note": "Skip stayed full outside 18 Mill Road.",
+      "status": "Logged"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neighbourhood Waste Pickup Schedule</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">VERSEHACK 1.0 prototype · local demo</p>
+      <h1>Neighbourhood Waste Pickup Schedule</h1>
+      <p class="lede">Pick a street, see the next truck, and log a missed pickup without hunting through chat forwards.</p>
+    </header>
+    <main>
+      <section class="panel" id="ward-panel"></section>
+      <section class="layout">
+        <aside class="panel" id="street-panel"></aside>
+        <section class="panel" id="schedule-panel"></section>
+      </section>
+      <section class="panel" id="report-panel"></section>
+    </main>
+    <footer>
+      <button type="button" id="reset-btn">Reset demo data</button>
+      <a href="/docs/presentation-brief.pdf">Presentation brief PDF</a>
+      <span>Seeded ward: Maple Lane Ward. Demo date is 6 Jan 2027.</span>
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>

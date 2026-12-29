@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>VERSEHACK 1.0 presentation brief — Neighbourhood Waste Pickup Schedule</title>
+    <style>
+      @page { size: A4 landscape; margin: 16mm; }
+      body { font-family: "Segoe UI", sans-serif; color: #173033; margin: 0; }
+      .slide {
+        page-break-after: always;
+        min-height: 160mm;
+        padding: 8mm 4mm;
+      }
+      .slide:last-child { page-break-after: auto; }
+      h1 { font-size: 34px; margin: 12px 0; }
+      h2 { font-size: 28px; margin: 0 0 16px; color: #0f6e73; }
+      p, li { font-size: 18px; line-height: 1.45; }
+      .meta { color: #4d676b; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <section class="slide">
+      <p class="meta">Slide 1 of 8 · VERSEHACK 1.0 Round 1</p>
+      <h1>Neighbourhood Waste Pickup Schedule</h1>
+      <p>A street-level pickup calendar and missed-pickup log for Maple Lane Ward.</p>
+      <p>Team: Monday Lin Paing Kee (solo)<br />Theme: Open Innovation · Sustainability / Smart Cities<br />Local prototype brief. Not a submitted Unstop entry.</p>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 2 of 8</p>
+      <h2>Problem statement</h2>
+      <p>Residents miss pickups because the ward calendar is split across a notice board, chat forwards, and a paper on the fridge. When a truck skips a lane, people have no simple place to log it. Overflow then sits on the street until the next cycle.</p>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 3 of 8</p>
+      <h2>Who faces it</h2>
+      <ul>
+        <li>Households on Maple Lane, Cedar Cross, Mill Road, and Well Court</li>
+        <li>New residents who never saw the original notice</li>
+        <li>Ward volunteers who currently collect complaints by phone</li>
+      </ul>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 4 of 8</p>
+      <h2>Proposed solution</h2>
+      <p>One local page shows the next pickup for a chosen street, the week calendar by waste type, a holiday note, and a missed-pickup form. The demo ward is seeded so a reviewer can try the flow without a municipal login.</p>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 5 of 8</p>
+      <h2>Innovation</h2>
+      <ul>
+        <li>Street-first view instead of a ward-wide poster</li>
+        <li>Holiday moves written next to the calendar, not in a separate message</li>
+        <li>Missed-pickup reports stay attached to the street that was skipped</li>
+      </ul>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 6 of 8</p>
+      <h2>Implementation approach</h2>
+      <ul>
+        <li>Node.js standard-library server, HTML/CSS/JS frontend</li>
+        <li>Seeded JSON for streets, pickups, and one existing report</li>
+        <li>No paid API, no resident accounts in this prototype</li>
+        <li>Reset button restores the demo ward</li>
+      </ul>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 7 of 8</p>
+      <h2>Expected impact</h2>
+      <ul>
+        <li>Fewer missed set-outs because the next window is obvious</li>
+        <li>Cleaner lanes after skipped pickups are logged the same day</li>
+        <li>A volunteer can read one list instead of a chat thread</li>
+      </ul>
+    </section>
+    <section class="slide">
+      <p class="meta">Slide 8 of 8</p>
+      <h2>Prototype and next step</h2>
+      <p>The working prototype runs at http://127.0.0.1:3014 after <code>npm start</code>. A reviewer can choose Maple Lane, read Wednesday’s general-waste window, and file a missed pickup. A later version could add printable street cards and a volunteer inbox, still without a paid service.</p>
+    </section>
+  </body>
+</html>

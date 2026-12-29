@@ -1,0 +1,13 @@
+{
+  "name": "versehack-neighbourhood-waste-pickup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neighbourhood Waste Pickup Schedule prototype for VERSEHACK 1.0. Local demo only.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
