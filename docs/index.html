@@ -4,26 +4,38 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Neighbourhood Waste Pickup Schedule</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f4d38'/%3E%3Cpath d='M9 11h14l-1.2 13.2A2 2 0 0 1 19.8 26h-7.6a2 2 0 0 1-2-1.8L9 11Z' fill='%23f4efe4'/%3E%3Cpath d='M8 9h16v2H8z' fill='%23c45c26'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header>
-      <p class="eyebrow">VERSEHACK 1.0 prototype · local demo</p>
-      <h1>Neighbourhood Waste Pickup Schedule</h1>
-      <p class="lede">Pick a street, see the next truck, and log a missed pickup without hunting through chat forwards.</p>
+    <a class="skip-link" href="#schedule-panel">Skip to street schedule</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-row">
+          <p class="eyebrow">VERSEHACK 1.0 prototype · local demo</p>
+          <span class="demo-pill">Demo mode</span>
+        </div>
+        <h1>Neighbourhood Waste Pickup Schedule</h1>
+        <p class="lede">Pick a street, see the next truck, and log a missed pickup without hunting through chat forwards.</p>
+      </div>
     </header>
     <main>
-      <section class="panel" id="ward-panel"></section>
+      <section class="panel ward-panel" id="ward-panel" aria-live="polite"></section>
       <section class="layout">
-        <aside class="panel" id="street-panel"></aside>
-        <section class="panel" id="schedule-panel"></section>
+        <aside class="panel street-panel" id="street-panel"></aside>
+        <section class="panel schedule-panel" id="schedule-panel"></section>
       </section>
-      <section class="panel" id="report-panel"></section>
+      <section class="panel report-panel" id="report-panel"></section>
     </main>
-    <footer>
-      <button type="button" id="reset-btn">Reset demo data</button>
-      <a href="./presentation-brief.pdf">Presentation brief PDF</a>
-      <span>Seeded ward: Maple Lane Ward. Demo date is 6 Jan 2027.</span>
+    <footer class="site-footer">
+      <div class="footer-actions">
+        <button type="button" id="reset-btn">Reset demo data</button>
+        <a class="brief-link" href="./presentation-brief.pdf">Presentation brief PDF</a>
+      </div>
+      <p class="footer-note">Seeded ward: Maple Lane Ward. Demo date is 6 Jan 2027.</p>
     </footer>
     <script src="./static-api.js"></script>
     <script src="./app.js"></script>
